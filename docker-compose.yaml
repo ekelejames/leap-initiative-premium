@@ -1,0 +1,10 @@
+services:
+  leap-initiative:
+    image: ekelejay/leap-initiative-premium:latest
+    container_name: leap-initiative-premium
+    pull_policy: always
+    ports:
+      - "3000:3000"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    restart: unless-stopped
