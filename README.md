@@ -29,6 +29,7 @@ Once the containers are running, access the LEAP Initiative playground in your b
 ```bash
 http://localhost:3000
 ```
+### Find Credentials in 'leap-credentials.txt' file
 
 ## Stopping the Application
 
